@@ -1,0 +1,87 @@
+body{
+    font-family: Arial;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+/* Header */
+header{
+    background-color: rgb(187, 142, 230);
+    color: bisque;
+    text-align: center;
+    padding:30px;
+} 
+
+/* Navigation */
+nav{
+    background-color: rgb(218, 218, 126);
+    text-align: center;
+    padding: 10px;
+}
+
+nav a{
+    color: white;
+ text-decoration: none;
+ margin: 15px;
+ font-weight:bold;
+}
+
+/* Section */
+section{
+    padding:200;
+    margin: 20px;
+    background-color:white ;
+    border-radius: 10px;
+}
+
+/* Project */
+.project{
+    border:1px solid #b16969;
+    padding: 10px;
+    margin-top:10px;
+}
+
+/* Footer */
+footer{
+    background-color: aquamarine;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+h2{
+    color: rgb(87, 207, 127);
+    text-align: center;
+}
+
+h3{
+    color: rgb(136, 187, 170);
+}
+
+section{
+    padding: 20px;
+    margin: 20px;
+    background: white;
+     border-radius:10px  ;
+     outline: 2px solid black;
+}
+
+.project{
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin-top: 10px;
+    outline: 2px solid green;
+}
+
+.project{
+    outline: 2px solid green;
+    outline-offset: 5px;
+}
+
+h2{
+    padding: 20px;
+    margin: 20px;
+    background: #ddd;
+    border-radius: 10px;
+    outline: 2px solid black;
+}
